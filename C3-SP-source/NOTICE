@@ -1,0 +1,12 @@
+C3-SP builds on the SCEG implementation:
+https://github.com/Legenddddd/SCEG
+
+The original SCEG MIT license and copyright notice are retained in LICENSE.
+
+The inherited ResNet-12 implementation references:
+https://github.com/Sha-Lab/FEAT
+https://github.com/WangYueFt/rfs
+https://github.com/kjunelee/MetaOptNet
+
+The C3-SP calibration and consensus/context readout are included in this package.
+Datasets and trained weights are distributed separately from the source code.

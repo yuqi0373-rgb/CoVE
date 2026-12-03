@@ -1,0 +1,10 @@
+{
+  "way": 10,
+  "shot": 5,
+  "query": 15,
+  "episodes_per_epoch": 56,
+  "loss_scale": 36,
+  "intra": 0.85,
+  "inter": 0.05,
+  "precision": "fp32"
+}

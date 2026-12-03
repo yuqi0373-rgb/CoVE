@@ -1,0 +1,10 @@
+{
+  "way": 10,
+  "shot": 5,
+  "query": 15,
+  "episodes_per_epoch": 27,
+  "loss_scale": 38,
+  "intra": 0.85,
+  "inter": 0.05,
+  "precision": "bf16"
+}
